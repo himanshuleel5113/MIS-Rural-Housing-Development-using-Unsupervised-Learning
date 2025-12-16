@@ -1,0 +1,16 @@
+house_id,village_id,state,district,house_age_years,rooms,monthly_income_INR,distance_to_road_km,population_density_per_km2,glcm_entropy,glcm_energy,glcm_contrast,glcm_homogeneity,vulnerability_score
+1001,201,UP,Sonbhadra,32,1,4800,5.2,120,6.78,0.07,680.3,0.04,89.5
+1002,201,UP,Sonbhadra,4,5,32000,0.3,610,3.85,0.61,240.2,0.58,5.2
+1003,202,Bihar,Madhepura,19,3,9200,2.4,370,5.56,0.22,440.7,0.20,41.8
+1004,203,Rajasthan,Bikaner,6,4,19000,1.1,290,4.65,0.37,330.9,0.34,24.6
+1005,204,Odisha,Mayurbhanj,27,2,5800,4.8,150,6.34,0.12,598.4,0.09,82.7
+1006,205,MP,Chhindwara,8,4,13500,1.7,330,5.11,0.30,365.8,0.28,31.9
+1007,206,Jharkhand,Hazaribagh,22,2,6700,3.9,200,5.97,0.16,510.5,0.14,57.3
+1008,207,Assam,Goalpara,14,3,10500,2.2,280,5.32,0.26,405.6,0.23,36.4
+1009,208,Karnataka,Bidar,2,6,35000,0.2,680,3.72,0.65,228.4,0.62,3.8
+1010,209,Maharashtra,Nandurbar,24,2,6100,4.5,180,6.15,0.14,545.8,0.12,63.9
+1011,210,West Bengal,Cooch Behar,10,3,12800,1.9,310,5.08,0.31,370.2,0.27,29.7
+1012,211,Bihar,Supaul,29,1,5200,5.0,140,6.56,0.08,642.1,0.05,86.4
+1013,212,Rajasthan,Jodhpur,5,5,21000,0.9,270,4.52,0.41,315.7,0.38,20.3
+1014,213,Odisha,Bargarh,17,3,8800,2.7,340,5.44,0.24,425.3,0.21,38.2
+1015,214,MP,Guna,12,4,14200,1.5,360,5.19,0.28,390.6,0.25,27.5

@@ -1,0 +1,32 @@
+{
+  "rows": 10000,
+  "images_generated": 2000,
+  "image_association_rate": 0.2,
+  "columns": [
+    "house_id",
+    "village_id",
+    "state",
+    "district",
+    "latitude",
+    "longitude",
+    "roof_type",
+    "wall_material",
+    "house_age_years",
+    "rooms",
+    "monthly_income_INR",
+    "sanitation",
+    "electricity",
+    "damage_level",
+    "flood_risk",
+    "earthquake_risk",
+    "distance_to_road_km",
+    "population_density_per_km2",
+    "image_path",
+    "glcm_entropy",
+    "glcm_energy",
+    "glcm_contrast",
+    "glcm_homogeneity",
+    "vulnerability_score"
+  ],
+  "notes": "Synthetic dataset for MIS for Rural Housing Development. Images are synthetic texture-like PNGs."
+}

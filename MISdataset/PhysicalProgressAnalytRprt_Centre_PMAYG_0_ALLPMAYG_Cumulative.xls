@@ -1,0 +1,163 @@
+<div id="ctl00_ContentPlaceHolder1_PanelPrint">
+	
+                                    <div>
+		<table class="table table-bordered" cellspacing="0" rules="all" border="1" id="ctl00_ContentPlaceHolder1_gvData" style="height:100%;width:100%;border-collapse:collapse;">
+			<tr class="GridViewScrollHeader " style="color:White;background-color:#78662F;">
+				<td colspan="8" style="color:BlueViolet;">.</td><td colspan="4"><b>Installment</b></td><td colspan="2" style="font-weight:bold;"> </td>
+			</tr><tr class="GridViewScrollHeader " style="color:White;background-color:#78662F;">
+				<th scope="col">
+                                                    #SNo
+                                                </th><th scope="col" style="font-weight:bold;">State Name</th><th scope="col">MoRD Target</th><th scope="col">Target fixed by States</th><th scope="col">Registered</th><th scope="col">GEO Tagged Out Of Registered</th><th scope="col">Sanctions Out of GEO Tagged</th><th scope="col">Sanctions with verified Accounts *</th><th scope="col">1st</th><th scope="col">2nd</th><th scope="col">3rd</th><th scope="col">4th</th><th scope="col">Completed &amp; verified</th><th scope="col">Completed</th>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:Beige;font-weight:bold;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl03_lblRowNumber" style="font-weight:bold;"></span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">Total</td><td>41453959</td><td>40319504</td><td>39639171</td><td>39401413</td><td>38629483</td><td>37672022</td><td>36069438</td><td>32097731</td><td>29400729</td><td>9307584</td><td>28938301</td><td>29153308</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl04_lblRowNumber" style="font-weight:bold;">1</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">ARUNACHAL PRADESH</td><td>35937</td><td>35935</td><td>35611</td><td>35607</td><td>35591</td><td>35402</td><td>34932</td><td>32534</td><td>31902</td><td>945</td><td>35591</td><td>35591</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl05_lblRowNumber" style="font-weight:bold;">2</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">ASSAM</td><td>2987868</td><td>2956360</td><td>2996604</td><td>2959895</td><td>2906466</td><td>2862140</td><td>2541975</td><td>2432756</td><td>2203717</td><td>0</td><td>2083020</td><td>2103668</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl06_lblRowNumber" style="font-weight:bold;">3</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">BIHAR</td><td>5012752</td><td>4921947</td><td>4919286</td><td>4916862</td><td>4908178</td><td>4852733</td><td>4835502</td><td>4417019</td><td>3980716</td><td>0</td><td>3919945</td><td>3928696</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl07_lblRowNumber" style="font-weight:bold;">4</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">CHHATTISGARH</td><td>2642224</td><td>2625984</td><td>2465881</td><td>2455204</td><td>2436765</td><td>2365307</td><td>2124324</td><td>1901196</td><td>1534479</td><td>673194</td><td>1708149</td><td>1709209</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl08_lblRowNumber" style="font-weight:bold;">5</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">GOA</td><td>257</td><td>257</td><td>278</td><td>268</td><td>254</td><td>253</td><td>254</td><td>243</td><td>228</td><td>0</td><td>243</td><td>243</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl09_lblRowNumber" style="font-weight:bold;">6</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">GUJARAT</td><td>902354</td><td>840180</td><td>837191</td><td>833317</td><td>828807</td><td>791948</td><td>816960</td><td>751869</td><td>559923</td><td>94628</td><td>632358</td><td>648895</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl10_lblRowNumber" style="font-weight:bold;">7</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">HARYANA</td><td>106460</td><td>82994</td><td>77736</td><td>77296</td><td>75577</td><td>74307</td><td>69659</td><td>41139</td><td>27920</td><td>0</td><td>27674</td><td>41176</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl11_lblRowNumber" style="font-weight:bold;">8</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">HIMACHAL PRADESH</td><td>121502</td><td>97835</td><td>97375</td><td>97313</td><td>97278</td><td>96833</td><td>96004</td><td>82381</td><td>58289</td><td>5685</td><td>55724</td><td>56166</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl12_lblRowNumber" style="font-weight:bold;">9</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">JAMMU AND KASHMIR</td><td>336498</td><td>335452</td><td>335489</td><td>335179</td><td>334707</td><td>333010</td><td>334488</td><td>324672</td><td>313283</td><td>51423</td><td>317232</td><td>320069</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl13_lblRowNumber" style="font-weight:bold;">10</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">JHARKHAND</td><td>2234176</td><td>1940325</td><td>1940313</td><td>1940153</td><td>1939748</td><td>1919993</td><td>1893233</td><td>1651365</td><td>1560231</td><td>384538</td><td>1583072</td><td>1587125</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl14_lblRowNumber" style="font-weight:bold;">11</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">KERALA</td><td>232916</td><td>229853</td><td>98391</td><td>85886</td><td>76851</td><td>75580</td><td>58855</td><td>35874</td><td>33870</td><td>0</td><td>34674</td><td>34676</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl15_lblRowNumber" style="font-weight:bold;">12</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">MADHYA PRADESH</td><td>5774572</td><td>5496232</td><td>5192539</td><td>5163652</td><td>4945975</td><td>4852124</td><td>4893154</td><td>4591502</td><td>4273067</td><td>3617425</td><td>4046562</td><td>4083507</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl16_lblRowNumber" style="font-weight:bold;">13</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">MAHARASHTRA</td><td>4370829</td><td>4213348</td><td>4172956</td><td>4162903</td><td>4136839</td><td>3980540</td><td>3820624</td><td>2402419</td><td>1909717</td><td>1146630</td><td>1548381</td><td>1562553</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl17_lblRowNumber" style="font-weight:bold;">14</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">MANIPUR</td><td>108550</td><td>108359</td><td>103274</td><td>102946</td><td>102148</td><td>99693</td><td>90833</td><td>56624</td><td>32224</td><td>0</td><td>27128</td><td>56719</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl18_lblRowNumber" style="font-weight:bold;">15</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">MEGHALAYA</td><td>188034</td><td>186310</td><td>184637</td><td>184549</td><td>184505</td><td>183610</td><td>184108</td><td>181884</td><td>164476</td><td>0</td><td>139027</td><td>154648</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl19_lblRowNumber" style="font-weight:bold;">16</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">MIZORAM</td><td>29967</td><td>29967</td><td>29964</td><td>29964</td><td>29959</td><td>29626</td><td>27703</td><td>25960</td><td>23276</td><td>7996</td><td>16628</td><td>25306</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl20_lblRowNumber" style="font-weight:bold;">17</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">NAGALAND</td><td>48830</td><td>48830</td><td>48738</td><td>48737</td><td>48736</td><td>48457</td><td>47992</td><td>41196</td><td>31888</td><td>0</td><td>36221</td><td>36273</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl21_lblRowNumber" style="font-weight:bold;">18</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">ODISHA</td><td>2849889</td><td>2813453</td><td>2808057</td><td>2807989</td><td>2807731</td><td>2773418</td><td>2803358</td><td>2592982</td><td>2480126</td><td>1721925</td><td>2489077</td><td>2492638</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl22_lblRowNumber" style="font-weight:bold;">19</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">PUNJAB</td><td>103674</td><td>77022</td><td>80521</td><td>79767</td><td>76620</td><td>75607</td><td>75444</td><td>67065</td><td>41627</td><td>0</td><td>43151</td><td>44732</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl23_lblRowNumber" style="font-weight:bold;">20</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">RAJASTHAN</td><td>2497121</td><td>2439448</td><td>2435962</td><td>2435443</td><td>2433496</td><td>2412187</td><td>2394833</td><td>1947175</td><td>1760927</td><td>0</td><td>1785868</td><td>1804371</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl24_lblRowNumber" style="font-weight:bold;">21</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">SIKKIM</td><td>1399</td><td>1399</td><td>3141</td><td>1588</td><td>1397</td><td>1375</td><td>1397</td><td>1393</td><td>1391</td><td>1386</td><td>1393</td><td>1393</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl25_lblRowNumber" style="font-weight:bold;">22</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">TAMIL NADU</td><td>957825</td><td>958169</td><td>780186</td><td>766042</td><td>739253</td><td>731740</td><td>738867</td><td>688638</td><td>659449</td><td>637288</td><td>653525</td><td>658826</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl26_lblRowNumber" style="font-weight:bold;">23</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">TRIPURA</td><td>376913</td><td>376913</td><td>376216</td><td>376216</td><td>376209</td><td>373483</td><td>376192</td><td>373282</td><td>370618</td><td>0</td><td>372193</td><td>373611</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl27_lblRowNumber" style="font-weight:bold;">24</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">UTTAR PRADESH</td><td>3685704</td><td>3656182</td><td>3656051</td><td>3656049</td><td>3656002</td><td>3637215</td><td>3653983</td><td>3643008</td><td>3624761</td><td>0</td><td>3636883</td><td>3641137</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl28_lblRowNumber" style="font-weight:bold;">25</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">UTTARAKHAND</td><td>69194</td><td>69187</td><td>68553</td><td>68551</td><td>68531</td><td>68245</td><td>68529</td><td>68249</td><td>68003</td><td>0</td><td>68202</td><td>68228</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl29_lblRowNumber" style="font-weight:bold;">26</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">WEST BENGAL</td><td>4569423</td><td>4569423</td><td>4956843</td><td>4931607</td><td>4569031</td><td>4424212</td><td>3465966</td><td>3429543</td><td>3402959</td><td>796613</td><td>3420081</td><td>3420282</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl30_lblRowNumber" style="font-weight:bold;">27</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">ANDAMAN AND NICOBAR</td><td>3424</td><td>3424</td><td>2684</td><td>2251</td><td>2591</td><td>2546</td><td>1975</td><td>1633</td><td>1404</td><td>0</td><td>1316</td><td>1317</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl31_lblRowNumber" style="font-weight:bold;">28</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">DADRA AND NAGAR HAVELI</td><td>11206</td><td>11207</td><td>11121</td><td>11113</td><td>10777</td><td>10708</td><td>9770</td><td>7116</td><td>5090</td><td>4201</td><td>5218</td><td>5218</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl32_lblRowNumber" style="font-weight:bold;">29</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">DAMAN AND DIU</td><td>158</td><td>158</td><td>171</td><td>169</td><td>158</td><td>128</td><td>57</td><td>54</td><td>42</td><td>0</td><td>43</td><td>43</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl33_lblRowNumber" style="font-weight:bold;">30</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">LAKSHADWEEP</td><td>45</td><td>54</td><td>56</td><td>53</td><td>53</td><td>53</td><td>53</td><td>49</td><td>46</td><td>0</td><td>45</td><td>45</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl34_lblRowNumber" style="font-weight:bold;">31</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">PUDUCHERRY</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl35_lblRowNumber" style="font-weight:bold;">32</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">ANDHRA PRADESH</td><td>247114</td><td>247000</td><td>247281</td><td>247000</td><td>246930</td><td>168128</td><td>182181</td><td>109131</td><td>97578</td><td>56536</td><td>86935</td><td>89851</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl36_lblRowNumber" style="font-weight:bold;">33</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">KARNATAKA</td><td>944140</td><td>943293</td><td>673061</td><td>584840</td><td>549316</td><td>388417</td><td>423229</td><td>194899</td><td>144759</td><td>106971</td><td>159826</td><td>164092</td>
+			</tr><tr class="GridViewScrollItem" align="left">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl37_lblRowNumber" style="font-weight:bold;">34</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">TELANGANA</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:White;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl38_lblRowNumber" style="font-weight:bold;">35</span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">LADAKH</td><td>3004</td><td>3004</td><td>3004</td><td>3004</td><td>3004</td><td>3004</td><td>3004</td><td>2881</td><td>2743</td><td>200</td><td>2916</td><td>3004</td>
+			</tr><tr class="GridViewScrollItem" align="left" style="background-color:Beige;font-weight:bold;">
+				<td class="GridViewScrollItemCommon">
+                                                    <span id="ctl00_ContentPlaceHolder1_gvData_ctl39_lblRowNumber" style="font-weight:bold;"></span>
+                                                </td><td class="GridViewScrollItemCommon" align="left" style="font-weight:bold;">Total</td><td>41453959</td><td>40319504</td><td>39639171</td><td>39401413</td><td>38629483</td><td>37672022</td><td>36069438</td><td>32097731</td><td>29400729</td><td>9307584</td><td>28938301</td><td>29153308</td>
+			</tr>
+		</table>
+	</div>
+                                
+</div>
